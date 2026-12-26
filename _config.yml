@@ -1,11 +1,11 @@
 # Setup
-title: Not Pure Poole
-description: A simple, beautiful, and powerful Jekyll theme for blogs
-url: https://vszhub.github.io
-avatar: /avatar.jpeg
+title: ONewInsights
+description: Oh behold New Insights freshly brewed for you. A blog about latest instights based on data analysis.
+url: https://ONewInsights.github.io
+avatar: /authors.png
 paginate: 5
 permalink: pretty
-cover_image: /bg.jpeg
+cover_image: /background_haeundae.jpeg
 
 # Gems
 plugins:
@@ -33,10 +33,10 @@ twitter:
   card: summary
 logo: logo.png
 social:
-  name: Songzi Vong
+  name: Eric Jin, Karlie Kang
   links:
-    - https://twitter.com/vszhub
-    - https://github.com/vszhub
+    - https://www.youtube.com/@ericyoung-ukjin4141
+    - https://www.youtube.com/@minsookang1055
 google_site_verification: xxxxx
 lang: en
 
@@ -54,6 +54,6 @@ sass:
 
 # Specify the author for blog posts
 author:
-  name: Songzi Vong
-  url: https://github.com/vszhub/
-  email: vszhub@gmail.com
+  name: Eric Jin, Karlie Kang
+  url: https://github.com/ONewInsights/
+  email: ericjin76@gmail.com, rkdalstn38@gmail.com

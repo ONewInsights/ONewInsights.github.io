@@ -1,13 +1,97 @@
-- title: Email
-  url:
-    - mailto://ericjin76@gmail.com
-    - mailto://rkdalstn38@gmail.com
-  icon: fas fa-envelope
-- title: Youtube
-  url:
-    - https://www.youtube.com/@ericyoung-ukjin4141
-    - https://www.youtube.com/@minsookang1055
-  icon: fab fa-youtube
-- title: GitHub
-  url: https://github.com/ONewInsights/ONewInsights.github.io.git
-  icon: fab fa-github
+0
+:
+
+Copy path
+title
+:
+Email (Young-Uk)
+
+Copy path
+url
+:
+mailto:ericjin76@gmail.com
+
+Copy path
+icon
+:
+fas fa-envelope
+
+Copy path
+
+1
+:
+
+Copy path
+title
+:
+Email (Minsoo)
+
+Copy path
+url
+:
+mailto:rkdalstn38@gmail.com
+
+Copy path
+icon
+:
+fas fa-envelope
+
+Copy path
+
+2
+:
+
+Copy path
+title
+:
+YouTube (Young-Uk)
+
+Copy path
+url
+:
+https://www.youtube.com/@ericyoung-ukjin4141
+
+Copy path
+icon
+:
+fab fa-youtube
+
+Copy path
+
+3
+:
+
+Copy path
+title
+:
+YouTube (Minsoo)
+
+Copy path
+url
+:
+https://www.youtube.com/@minsookang1055
+
+Copy path
+icon
+:
+fab fa-youtube
+
+Copy path
+
+4
+:
+
+Copy path
+title
+:
+GitHub
+
+Copy path
+url
+:
+https://github.com/ONewInsights/ONewInsights.github.io
+
+Copy path
+icon
+:
+fab fa-github

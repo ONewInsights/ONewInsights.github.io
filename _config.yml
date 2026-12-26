@@ -28,12 +28,14 @@ exclude:
   - not-pure-poole.gemspec
 
 # Optimize Jekyl SEO Tag
-twitter:
-  username: vszhub
-  card: summary
+# twitter:
+#   username:
+#   card: summary
 logo: logo.png
 social:
-  name: Eric Jin, Karlie Kang
+  name:
+    - Eric Jin
+    - Karlie Kang
   links:
     - https://www.youtube.com/@ericyoung-ukjin4141
     - https://www.youtube.com/@minsookang1055
@@ -56,4 +58,6 @@ sass:
 author:
   name: Eric Jin, Karlie Kang
   url: https://github.com/ONewInsights/
-  email: ericjin76@gmail.com, rkdalstn38@gmail.com
+  email:
+    - ericjin76@gmail.com
+    - rkdalstn38@gmail.com

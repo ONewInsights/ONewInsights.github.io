@@ -1,9 +1,13 @@
 - title: Email
-  url: mailto://vszhub@gmail.com
+  url:
+    - mailto://ericjin76@gmail.com
+    - mailto://rkdalstn38@gmail.com
   icon: fas fa-envelope
-- title: Twitter
-  url: https://twitter.com/vszhub
-  icon: fab fa-twitter
+- title: Youtube
+  url:
+    - https://www.youtube.com/@ericyoung-ukjin4141
+    - https://www.youtube.com/@minsookang1055
+  icon: fab fa-youtube
 - title: GitHub
-  url: https://github.com/vszhub/not-pure-poole
+  url: https://github.com/ONewInsights/ONewInsights.github.io.git
   icon: fab fa-github

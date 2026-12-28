@@ -73,7 +73,20 @@ You *can* edit for free with **CapCut (Free)**, **Bandicut (Free)**, **DaVinci R
 
 ---
 
-## 5. Surprise Plot Twist: YouTube's Seed Audience 🎯
+## 5. Here is What You Can Get From... 🎬
+
+Curious what the actual final result looks like? Here is what you can get from:
+* **$0:** Editing the entire video without a single paid tool subscription.
+* **Hands-on home-made studio:** A gooseneck stand previously used for watching Netflix in bed, plus a kitchen induction splash guard repurposed as a clean backdrop.
+* **5 years of amateur experience:** Editing videos at church!
+
+[![Watch the Final Short on YouTube](https://img.youtube.com/vi/OTNhe7N8vf8/hqdefault.jpg)](https://youtube.com/shorts/OTNhe7N8vf8?si=_GXNjmYbzi0nkrK9)
+
+▶️ **[Watch on YouTube Shorts](https://youtube.com/shorts/OTNhe7N8vf8?si=_GXNjmYbzi0nkrK9)**
+
+---
+
+## 6. Surprise Plot Twist: YouTube's Seed Audience 🎯
 
 Once the video went live, I tested uploading it on two different accounts:
 * 👨 **My account:** Over **60% of viewers were men in their 20s–30s**.
@@ -83,7 +96,7 @@ YouTube tests new Shorts with a **seed audience** shaped by the uploader account
 
 ---
 
-## 6. Wrapping Up ✨
+## 7. Wrapping Up ✨
 
 Making a great 30-second video is a balancing act between **budget** and **elbow grease**. Paid AI tools save time, while free workflows give you control—if you don't mind dodging watermarks, paywalls, 10-second AI limits, and ad-gated SFX. Pair the right editing workflow with the right YouTube account, and your Short has the best shot at finding its crowd!
 

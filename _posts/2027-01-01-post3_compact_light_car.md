@@ -9,7 +9,7 @@ toc: true
 math: false
 ---
 
-Hey everyone! 👋 2026 was truly an eventful year, wasn't it? Globally, it was marked by U.S. military actions against Iran and fears of a Strait of Hormuz blockade, the prolonged Russia-Ukraine war, the rapid rise of China, and the explosive growth of AI. Domestically, we saw soaring housing prices, growing economic and lifestyle stratification driven by massive performance bonuses at major conglomerates like Samsung and SK Hynix, severe stock market volatility, and political instability. All of these currents directly and indirectly affected our daily lives, hitting us hardest in the form of high interest rates and high inflation. Perhaps as a result, there was a noticeable shift in the automotive market as well.
+Hey everyone! 👋 2026 was a whirlwind year—from global tensions (Iran, Ukraine, China’s rise, and the AI boom) to domestic turbulence (soaring housing prices, stock volatility, widening wealth gaps, and political instability). Ultimately, all of it hit our wallets as high interest rates and inflation, triggering a clear shift in the car market as well.
 
 Recently, I sold a 20-year-old Kia Morning on the used car market. I had only expected scrap value, so I was genuinely surprised when it sold for a significant premium. When I asked the dealer, they told me that demand for compact cars had surged recently. Why did this shift happen? Is it truly connected to all the domestic and global changes we experienced in 2026? And what lies ahead in 2027? Driven by curiosity, I put together this friendly, easy-to-read analysis.
 

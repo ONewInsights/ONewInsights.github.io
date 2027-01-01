@@ -26,6 +26,7 @@ exclude:
   - README.md
   - scripts/
   - not-pure-poole.gemspec
+  - not-pure-poole-readme.md
 
 # Optimize Jekyl SEO Tag
 # twitter:
@@ -39,7 +40,7 @@ social:
   links:
     - https://www.youtube.com/@ericyoung-ukjin4141
     - https://www.youtube.com/@minsookang1055
-google_site_verification: xxxxx
+# google_site_verification: xxxxx  # We have google site verification so disable
 lang: en
 
 sass:
@@ -53,6 +54,12 @@ sass:
 
 # Replace this value and uncomment to enable Disqus
 # disqus: xxxxxx
+
+# defaults
+defaults:
+  - googled9ea4d3770010ee1.html
+
+sitemap: False
 
 # Specify the author for blog posts
 author:
